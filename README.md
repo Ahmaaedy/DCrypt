@@ -9,6 +9,7 @@ app_file: app.py
 pinned: false
 ---
 
+
 # Dcrypt — signal executer (paste) + momentum trader (mt)
 
 Two paper-first Solana memecoin signal pipelines behind one Gradio UI.
