@@ -21,7 +21,7 @@ Two paper-first Solana memecoin signal pipelines behind one Gradio UI.
 - `NOTIFY_BOT_TOKEN`, `NOTIFY_CHAT_ID` (optional)
 - `DB_URL_PASTE`, `DB_URL_MT` (optional; defaults `sqlite+aiosqlite:///dcrypt_{paste,mt}.db`)
 
-## Notes
+## Note
 - Free Spaces have ephemeral disks: `*.db` is wiped on restart.
 - Paper trading only; live mode stays local.
 - `dcrypt_paste/` and `dcrypt_mt/` are independent subprojects with their own tests.
