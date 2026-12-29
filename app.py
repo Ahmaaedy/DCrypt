@@ -4,7 +4,7 @@ DRY_RUN=true (default) -> UI only, no Telegram connection; DBs are read/tailed.
 DRY_RUN=false -> start both pipelines (paper mode) in background threads.
 
 Env/secrets: TG_API_ID, TG_API_HASH, TG_SESSION_STRING, TG_CHANNELS,
-RPC_URL, DB_URL_PASTE, DB_URL_MT, NOTIFY_BOT_TOKEN, NOTIFY_CHAT_ID.
+RPC_URL, DB_URL_PASTE, DB_URL_MT, NOTIFY_BOTTOKEN, NOTIFY_CHAT_ID.
 """
 from __future__ import annotations
 
