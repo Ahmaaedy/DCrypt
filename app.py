@@ -25,6 +25,7 @@ class _GradioLogHandler(logging.Handler):
     def emit(self, record):
         try:
             _log_lines.append(self.format(record))
+
         except Exception:
             pass
 
